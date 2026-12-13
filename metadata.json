@@ -1,0 +1,6 @@
+{
+  "name": "EduPlan MPI",
+  "description": "Sistem Informasi Perencanaan dan Manajemen Pembelajaran Pendidikan (Education Planning Management Information) dengan dukungan multi-peran Admin, Guru, dan Siswa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
